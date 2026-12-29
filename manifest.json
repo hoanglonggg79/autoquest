@@ -11,10 +11,26 @@
   ],
   "music": {
     "enabled": true,
-    "season": "Mặc Định",
-    "label": "Sao mình chưa nắm tay nhau",
-    "file": "bgm-default.mp3",
-    "url": "https://raw.githubusercontent.com/hoanglonggg79/autoquest/main/assets/bgm-default.mp3",
-    "sha256": "70dc57a57f2171a2b0b3e9136b75fb0f821a11dff5fa938c181cbd7a6bd1af46"
+    "season": "tet",
+    "tracks": [
+      {
+        "label": "Ngày Xuân Long Phụng Sum Vầy",
+        "file": "lpsv.mp3",
+        "url": "https://raw.githubusercontent.com/hoanglonggg79/autoquest/main/assets/lpsv.mp3",
+        "sha256": "62851aac748eaeb9c502b019292e41164915e870f97f81f3c179c25a96594db0"
+      },
+      {
+        "label": "Tết Đong Đầy",
+        "file": "tdd.mp3",
+        "url": "https://raw.githubusercontent.com/hoanglonggg79/autoquest/main/assets/tdd.mp3",
+        "sha256": "6649f4ec3dfe67d39ba970c17301c5b5ddf4cbef1628683912e6ec4efa122cde"
+      },
+      {
+        "label": "Tạm Biệt Năm Cũ Qua, Chào Mừng Năm Mới Đến",
+        "file": "tbncq_cmnmd.mp3",
+        "url": "https://raw.githubusercontent.com/hoanglonggg79/autoquest/main/assets/tbncq_cmnmd.mp3",
+        "sha256": "419878b39fbfc468a706bddc723ed6e4496ebf1286f3e19e1f434c27921e80ec"
+      }
+    ]
   }
 }
